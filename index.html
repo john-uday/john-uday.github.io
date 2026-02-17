@@ -41,7 +41,7 @@
     }
 
     h2 {
-      margin-bottom: 15px;
+      margin-bottom: 20px;
       color: #38bdf8;
       border-bottom: 2px solid #38bdf8;
       display: inline-block;
@@ -53,11 +53,29 @@
       padding: 20px;
       margin: 15px 0;
       border-radius: 10px;
-      transition: 0.3s;
     }
 
-    .card:hover {
-      transform: translateY(-5px);
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      background: #1e293b;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #334155;
+    }
+
+    th {
+      background: #334155;
+      color: #38bdf8;
+    }
+
+    tr:hover {
       background: #334155;
     }
 
@@ -76,19 +94,6 @@
       background: #1e293b;
       margin-top: 40px;
       color: #94a3b8;
-    }
-
-    button {
-      background: #38bdf8;
-      border: none;
-      padding: 10px 15px;
-      border-radius: 5px;
-      cursor: pointer;
-      margin-top: 10px;
-    }
-
-    button:hover {
-      background: #0ea5e9;
     }
   </style>
 </head>
@@ -120,22 +125,42 @@
 <section>
   <h2>Projects</h2>
 
-  <div class="card">
-    <h3>Static Website Project</h3>
-    <p>A responsive static website built using HTML, CSS and JS.</p>
-    <a href="https://john-uday.github.io/static-page/" target="_blank">
-      View Live
-    </a>
-  </div>
+  <table>
+    <tr>
+      <th>Project Title</th>
+      <th>Live Demo</th>
+      <th>Source Code</th>
+    </tr>
 
-  <div class="card">
-    <h3>GitHub Repositories</h3>
-    <p>Explore my coding projects on GitHub.</p>
-    <a href="https://github.com/john-uday" target="_blank">
-      Visit GitHub
-    </a>
-  </div>
+    <tr>
+      <td>Static Website</td>
+      <td>
+        <a href="https://john-uday.github.io/static-page/" target="_blank">
+          View
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/john-uday/static-page" target="_blank">
+          GitHub
+        </a>
+      </td>
+    </tr>
 
+    <tr>
+      <td>Portfolio Website</td>
+      <td>
+        <a href="https://john-uday.github.io/" target="_blank">
+          View
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/john-uday/john-uday.github.io" target="_blank">
+          GitHub
+        </a>
+      </td>
+    </tr>
+
+  </table>
 </section>
 
 <section>
@@ -143,7 +168,7 @@
   <div class="card">
     <p>Email: your-email@example.com</p>
     <p>
-      <a href="https://github.com/john-uday" target="_blank">GitHub</a>
+      <a href="https://github.com/john-uday" target="_blank">GitHub Profile</a>
     </p>
   </div>
 </section>
